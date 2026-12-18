@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 /* Global baseline */
 *, *::before, *::after { box-sizing: border-box; }
@@ -11,8 +12,6 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 }
 ::selection { background: #a72e49; color: #fff; }
 img, iframe { max-width: 100%; }
-
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 * {
 
